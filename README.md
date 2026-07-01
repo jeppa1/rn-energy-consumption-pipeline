@@ -1,5 +1,7 @@
 #  Data Pipeline: Municipal Electricity Consumption (RN)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jeppa1/rn-energy-consumption-pipeline/blob/main/API_EPE.ipynb)
+
 This repository contains an automated Python data pipeline (ETL) developed to process, estimate, and standardize electricity consumption data for the 167 municipalities of Rio Grande do Norte (RN), Brazil, covering the historical period from 2004 to 2023.
 
 ##  Project Objective
